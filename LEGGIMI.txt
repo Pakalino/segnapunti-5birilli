@@ -1,0 +1,13 @@
+SEGNAPUNTI 5 BIRILLI - PWA
+
+Contenuto: index.html, manifest.webmanifest, sw.js, hero.jpg, icons/
+
+Per usarla su iPad/iPhone serve metterla online su un indirizzo HTTPS (gratuito):
+  - Netlify Drop (app.netlify.com/drop): trascina la cartella decompressa.
+  - oppure GitHub Pages / Cloudflare Pages.
+
+Poi, da Safari sull'iPad: apri l'indirizzo > Condividi > "Aggiungi a Home".
+Dopo la prima apertura funziona anche offline.
+
+Le regole (punti, buche, penalita, tipi di fallo) si cambiano dalla pagina Opzioni
+e restano salvate sul dispositivo. Esporta/Importa per copiarle da un dispositivo all'altro.
